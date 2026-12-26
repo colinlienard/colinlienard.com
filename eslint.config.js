@@ -47,6 +47,8 @@ export default [
 			'unicorn/single-line-block-comment-style': 'off',
 			'unicorn/prefer-early-return': 'off',
 			'unicorn/prefer-continue': 'off',
+			'unicorn/prefer-smaller-scope': 'off',
+			'unicorn/no-null': 'off',
 		},
 	},
 	{

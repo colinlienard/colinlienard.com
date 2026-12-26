@@ -1,3 +1,5 @@
+const NON_BREAKING_SPACE = '\u{A0}';
+
 const ui = {
 	fr: {
 		'menu.role': 'Full-Stack Engineer',
@@ -36,9 +38,7 @@ const ui = {
 		'hero.contributions': 'contributions sur la dernière année',
 		'experience.title': 'Expérience',
 		'experience.mobsuccess.role.fullstack': 'Full-Stack Engineer chez',
-		'experience.mobsuccess.period.fullstack': '2025 - Présent, Paris (distanciel)',
-		'experience.mobsuccess.role.frontend': 'Développeur Front-End',
-		'experience.mobsuccess.period.frontend': '2023 - 2025',
+		'experience.mobsuccess.period.fullstack': '2023 - 2026, Paris (distanciel)',
 		'experience.mobsuccess.b1':
 			'Développé des applications web utilisées par de grandes entreprises françaises pour piloter leurs campagnes publicitaires.',
 		'experience.mobsuccess.b2':
@@ -90,7 +90,7 @@ const ui = {
 		'hero.p1.mid1':
 			' with 4+ years of experience, specialized in developer experience and complex web interfaces. Based in ',
 		'hero.p1.city': 'Limoges, France 🇫🇷',
-		'hero.p1.mid2': ', I\u{A0}work ',
+		'hero.p1.mid2': `, I${NON_BREAKING_SPACE}work `,
 		'hero.p1.remote': 'remotely',
 		'hero.p1.post': '.',
 		'hero.p2.pre': 'I help ',
@@ -106,9 +106,7 @@ const ui = {
 		'hero.contributions': 'contributions in the last year',
 		'experience.title': 'Experience',
 		'experience.mobsuccess.role.fullstack': 'Full-Stack Engineer at',
-		'experience.mobsuccess.period.fullstack': '2025 - Present, Paris (remote)',
-		'experience.mobsuccess.role.frontend': 'Front-End Developer',
-		'experience.mobsuccess.period.frontend': '2023 - 2025',
+		'experience.mobsuccess.period.fullstack': '2023 - 2026, Paris (remote)',
 		'experience.mobsuccess.b1':
 			'Built web applications used by major French companies to run their advertising campaigns.',
 		'experience.mobsuccess.b2':

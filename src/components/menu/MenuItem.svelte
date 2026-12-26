@@ -26,7 +26,8 @@
 	"
 	{onmouseenter}
 	onclick={onselect}
-	>{@render children()}
+>
+	{@render children()}
 	{#if isLink}
 		<ArrowUpRightIcon class="ml-auto size-4" />
 	{/if}

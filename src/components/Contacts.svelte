@@ -167,9 +167,7 @@
 			Colin Lienard <ShieldCheckIcon class="inline size-[1em] -translate-y-0.5 text-muted" />
 		</div>
 		<div class="mt-1 flex items-end justify-between gap-3">
-			<p class="text-sm text-muted">
-				{labels.linkedinHeadline}<br />{labels.linkedinLocation}
-			</p>
+			<p class="text-sm text-muted">{labels.linkedinHeadline}<br />{labels.linkedinLocation}</p>
 			<a
 				class="h-fit rounded-full bg-[#0A66C2] px-3 py-1 text-sm text-bg transition-[filter] hover:brightness-120 dark:bg-[#71B7FB]"
 				href={CONTACT.linkedin}
